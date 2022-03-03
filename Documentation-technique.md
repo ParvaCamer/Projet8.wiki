@@ -1,4 +1,4 @@
-**Introduction** :
+## **Introduction** :
 
 L'application comporte les fichiers suivants :
  * app.js
@@ -22,13 +22,13 @@ En résumé, lorsqu'un client envoie une requête à l'application :
  * le contrôleur demande au modèle approprié d'effectuer les traitements et notifie à la vue que la requête est traitée
  * la vue notifiée fait une requête au modèle pour se mettre à jour (par exemple affiche le résultat du traitement via le modèle)
 
-1. App.js
+## 1. App.js
  * `new Todo()`
    ligne 18 : Créé une nouvelle Todo List
  * `setView()`
    ligne 20 : Ajoute la route de la page dans l'URL
 
-2. Controller.js
+## 2. Controller.js
  * `setView`
    ligne 54 : Charge et initialise la vue
  * `showAll`
@@ -60,7 +60,7 @@ En résumé, lorsqu'un client envoie une requête à l'application :
  * `_updateFilterState`
    ligne 271 : Met simplement à jour les états sélectionnés du navigateur de filtre
 
-3. Helper.js
+## 3. Helper.js
  * `qs`
    ligne 6 : Récupère l'élément par le sélecteur CSS (querySelector)
  * `qsa`
@@ -72,7 +72,7 @@ En résumé, lorsqu'un client envoie une requête à l'application :
  * `$parent`
    ligne 39 : Trouve le parent de l'élément avec le nom de balise donné
 
-4. Model.js
+## 4. Model.js
  * `create`
    ligne 20 : Crée un nouveau modèle de todo
  * `read`
@@ -86,7 +86,7 @@ En résumé, lorsqu'un client envoie une requête à l'application :
  * `getCount`
    ligne 96 : Renvoie le nombre de tous les todos
 
-5. Store.js
+## 5. Store.js
  * `find`
    ligne 42 : Recherche des éléments en fonction d'une requête donnée en tant qu'objet JavaScript
  * `findAll`
@@ -98,7 +98,7 @@ En résumé, lorsqu'un client envoie une requête à l'application :
  * `drop`
    ligne 143 : Va abandonner tout le stockage et recommencer à zéro
 
-6. Template.js
+## 6. Template.js
  * `show`
    ligne 60 : Crée une chaîne HTML et la renvoie pour la placer dans l'application
  * `itemCounter`
@@ -106,7 +106,7 @@ En résumé, lorsqu'un client envoie une requête à l'application :
  * `clearCompletedButton`
    ligne 103 : Met à jour le texte dans le bouton "Clear Completed"
 
-7. View.js
+## 7. View.js
  * `_removeItem`
    ligne 30 : Supprime la todo en fonction de l'ID
  * `_clearCompletedButton`

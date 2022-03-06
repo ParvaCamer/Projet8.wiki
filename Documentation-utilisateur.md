@@ -48,3 +48,28 @@ Attention, une fois les todos supprimés, vous ne pourrez pas revenir en arrièr
 
 ## 4. Les différentes catégories des todo
 
+![n,efjnnj](https://user-images.githubusercontent.com/64281030/156926458-812b822f-5ca9-4ad3-9dcd-0ef2ebbd5fd0.png)
+
+Vos todos ont différents états :
+ * All (tout les todos)
+ * Active (les todos qui doivent être réalisés)
+ * Completed (les todos qui ont été complétés et qui sont barrés)
+
+I/ All
+
+![kjnjnkjnkjn](https://user-images.githubusercontent.com/64281030/156926564-e6c3c5f3-506f-4eec-8f00-58698b4630b5.png)
+
+Dans la catégorie "All", l'application affiche tous les todos, que ça soit les todos encore à faire et ceux qui sont complétés.
+
+II/ Active
+
+![zaezaea](https://user-images.githubusercontent.com/64281030/156926592-d83447cd-69a1-4adf-838b-7f35b51e354d.png)
+
+Dans la catégorie "Active", l'application n'affiche que les todos qui sont encore à faire. Les todos complétés ne sont pas affichés.
+
+III/ Completed
+
+![njnkjn](https://user-images.githubusercontent.com/64281030/156926641-fafa5998-e556-4fb7-933c-9400bcfebab9.png)
+
+Dans la catégorie "Completed", l'application n'affiche que les todos qui sont complétés, barrés. Les todos encore actifs et à faire ne sont pas affichés.
+

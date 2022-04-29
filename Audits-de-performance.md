@@ -132,3 +132,18 @@ Nous obtenons une note de 96/100, une très bonne note pour cette catégorie.
 Rien à redire sur les audits. Les publicités se chargent rapidement et ne gênent pas le déroulement de l'application.
 
 # 4/ Comparaison avec notre application
+![uofeiubefzbuij](https://user-images.githubusercontent.com/64281030/165914294-13029536-0e81-4a0f-a5c2-f0b99d46ceed.png)
+
+Nous pouvons voir que notre application est mieux optimisée.
+
+En effet, les scores de l'audit sont bien meilleurs. Nous pouvons le voir grâce à la note de 100/100 en Performance (contrairement à 64/100 pour l'application TodoListMe) et de 83/100 dans les Bonnes Pratiques (contrairement à 60/100 pour TodoListMe). De plus, notre application ne comporte pas de pubs.
+
+# 5/ Résumé et conclusion
+
+Pour conclure cet audit de performance, nous pouvons constater plusieurs choses.
+
+D'après le benchmark, si nous comparons les deux applications de todos, nous pouvons voir que la notre est plus sobre, plus belle, épurée avec les fonctionnalités de base mais suffisantes. TodoListMe elle fait le choix de trop surcharger son interface avec des fonctionnalités presque inutiles, et le choix des couleurs n'est pas le meilleur choix possible. De plus, le côté réactif n'existe pas.
+
+D'après les outils de la console de Chrome, nous pouvons voir que notre application est bien mieux optimisée (100 contre 64), de même pour les pratiques (83 contre 60).
+
+Notre application est donc meilleure sur tous les points.
